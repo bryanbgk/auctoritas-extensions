@@ -1,0 +1,12 @@
+{
+  "name": "auctoritas-extensions",
+  "private": true,
+  "type": "module",
+  "description": "Catálogo oficial de extensões do Auctoritas",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "validate:offline": "node scripts/validate.mjs --offline",
+    "version-block": "node scripts/version-block.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

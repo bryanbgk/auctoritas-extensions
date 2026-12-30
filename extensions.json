@@ -1,0 +1,28 @@
+{
+  "$schema": "./schema.json",
+  "schemaVersion": 1,
+  "extensions": [
+    {
+      "id": "kanban",
+      "name": "Kanban e recorrência",
+      "description": "Quadro Kanban com colunas configuráveis e tarefas recorrentes, que se recriam ao serem concluídas.",
+      "author": "bryanbgk",
+      "repo": "https://github.com/bryanbgk/auctoritas-ext-kanban",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "ref": "54342b56a3a863efe40008bde99b0896c3305584",
+          "main": "dist/extension.js",
+          "style": "dist/extension.css",
+          "sha256": {
+            "main": "4c9f8ca2672337742355641753b63cb2f2248ae698ec85a14c780a0787bfffc4",
+            "style": "7f9e0d57586bf24430fe7dd64db43a0b96b54643778859c73724395ca4e72a7b"
+          },
+          "releasedAt": "2026-12-30",
+          "notes": "Primeira versão como extensão externa."
+        }
+      ]
+    }
+  ]
+}
