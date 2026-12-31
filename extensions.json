@@ -23,6 +23,28 @@
           "notes": "Primeira versão como extensão externa."
         }
       ]
+    },
+    {
+      "id": "financas",
+      "name": "Controle financeiro",
+      "description": "Card na tela principal com o valor atual, entradas, saídas e histórico de transações.",
+      "author": "BrittosMonteiro",
+      "repo": "https://github.com/BrittosMonteiro/auctoritas-ext-financial-control",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "ref": "0b182a2f0733728f6d46268cf98ba31a370e8883",
+          "main": "dist/extension.js",
+          "style": "dist/extension.css",
+          "sha256": {
+            "main": "2d786922308f0f2853259b943a81574c6bf6d430baa942a2494aa79c596953df",
+            "style": "768ff42264ba8ffe441c1df41db4e5db8ad7f05d706b3a00c28651df38d266eb"
+          },
+          "releasedAt": "2026-12-30",
+          "notes": "Primeira versão. Requer o Auctoritas 0.5.0 ou mais novo."
+        }
+      ]
     }
   ]
 }

@@ -4,6 +4,23 @@ A entrada mais recente fica no topo.
 
 ---
 
+## 2026-12-30 · Controle financeiro 1.0.0
+
+**Solicitação**: listar a extensão Controle financeiro, movida do app para
+[auctoritas-ext-financial-control](https://github.com/BrittosMonteiro/auctoritas-ext-financial-control).
+
+**Decisões**
+- O id é `financas`, diferente do nome do repositório, para manter os dados de
+  quem testou a versão interna.
+- Requer o app 0.5.0 (`homeCard`). O catálogo não tem campo de versão mínima do
+  app, então isso está em `notes`, e a própria extensão avisa em apps antigos.
+- O `ref` aponta para o commit da branch `feature/extensao-financas` da
+  extensão, que continua válido com merge commit.
+
+**Alterações**: `extensions.json`.
+
+---
+
 ## 2026-12-30 · Catálogo inicial
 
 **Solicitação**: ter uma lista oficial das extensões aprovadas pelo usuário,
