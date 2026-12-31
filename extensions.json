@@ -32,6 +32,19 @@
       "repo": "https://github.com/BrittosMonteiro/auctoritas-ext-financial-control",
       "versions": [
         {
+          "version": "1.2.0",
+          "apiVersion": 1,
+          "ref": "b693e2b49daf95be72228c711143a5fb9c6b6286",
+          "main": "dist/extension.js",
+          "style": "dist/extension.css",
+          "sha256": {
+            "main": "f3fb6f480db0c61e225e92a33fb957797c57fdb8de9c04a5fb0efb40eaacdafb",
+            "style": "737c6cf4a50d462bd03231e54fe4ee0a24c460a5545e84a58b3e9f9ec6cb80ab"
+          },
+          "releasedAt": "2026-12-31",
+          "notes": "Edição de transações e repetições, resumo do mês e histórico agrupado por mês. Requer o Auctoritas 0.5.0 ou mais novo."
+        },
+        {
           "version": "1.1.0",
           "apiVersion": 1,
           "ref": "0d133ffaa9f614c5c50d60722578fdcb5bd2b1a0",

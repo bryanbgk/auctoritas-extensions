@@ -4,6 +4,20 @@ A entrada mais recente fica no topo.
 
 ---
 
+## 2026-12-31 · Controle financeiro 1.2.0
+
+**Solicitação**: publicar a versão 1.2.0, com edição de transações e repetições,
+resumo do mês e histórico agrupado por mês.
+
+**Decisões**
+- O `ref` aponta para o merge do PR #4 na `main` da extensão.
+- As versões 1.1.0 e 1.0.0 continuam na lista. O app instala a mais nova
+  compatível.
+
+**Alterações**: `extensions.json`.
+
+---
+
 ## 2026-12-31 · Controle financeiro 1.1.0
 
 **Solicitação**: publicar a versão 1.1.0, com parcelamento, repetição mensal e
